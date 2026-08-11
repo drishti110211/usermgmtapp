@@ -6,7 +6,7 @@ A modern, high-density **People Directory & User Intelligence Workspace** built 
 
 ## 🚀 Live Demo
 
-> **Live Application URL**: [https://usermgmtapp.vercel.app/](https://usermgmtapp.vercel.app/) *(Placeholder — Add your live deployed link here)*
+> **Live Application URL**: [https://usermgmtapp.vercel.app/]https://usermgmtapp.vercel.app?_vercel_share=AXC1djkqygv18DRJDmdGLxNqeY8uchqk
 
 ---
 
